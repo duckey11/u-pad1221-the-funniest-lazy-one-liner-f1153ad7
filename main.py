@@ -9,7 +9,7 @@ import os
 
 LINE = (
     "My robot vacuum quit halfway across the rug, docked itself for a nap, "
-    "and honestly I've never respected a coworker more."
+    "and honestly it deserves a raise."
 )
 
 
